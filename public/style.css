@@ -1,0 +1,71 @@
+/* Reset basic browser margins and set a default font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center the content on the screen with a dark background */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Takes up the full height of the screen */
+}
+
+/* Style the container holding the search elements */
+.search-container {
+    text-align: center;
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.search-container h1 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+/* Layout for the input and button side-by-side */
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+/* Style the text box */
+#film-input {
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background-color: #2b2b2b;
+    color: white;
+    width: 250px;
+    outline: none;
+}
+
+/* Change border color when the user clicks inside the text box */
+#film-input:focus {
+    border-color: #007bff;
+}
+
+/* Style the search button */
+#search-btn {
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Make the button slightly darker when hovering over it */
+#search-btn:hover {
+    background-color: #0056b3;
+}
