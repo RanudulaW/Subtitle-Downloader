@@ -69,3 +69,90 @@ body {
 #search-btn:hover {
     background-color: #0056b3;
 }
+
+/* New styles for the results page */
+.results-container {
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    width: 80%;
+    max-width: 800px;
+}
+
+#movie-links-box {
+    margin-top: 20px;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.back-btn {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.back-btn:hover {
+    text-decoration: underline;
+}
+
+/* --- Movie List Styles --- */
+
+#movie-links-box {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between each movie card */
+}
+
+.movie-card {
+    display: flex;
+    flex-direction: row;
+    background-color: #333333; /* Dark background matching the image */
+    padding: 15px;
+    border-bottom: 1px solid #444; /* Subtle divider line */
+    gap: 15px;
+}
+
+.movie-thumb img {
+    width: 140px;
+    height: auto;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.movie-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.movie-title {
+    margin: 0 0 10px 0;
+    font-size: 1.1rem;
+    color: #ffffff;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+/* Tag Styles */
+.movie-tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.tag-dl { color: #FFD700; } /* Yellow */
+.tag-hc { color: #00FF7F; } /* Green */
+.tag-wt { color: #FF00FF; } /* Magenta */
+.tag-fb { color: #00FFFF; } /* Cyan */
+.tag-zm { color: #DDA0DD; } /* Purple/Pink */
+
+.movie-time {
+    color: #999999;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
